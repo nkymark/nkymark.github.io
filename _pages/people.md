@@ -39,6 +39,16 @@ Cameron Tripp, Thenuli Munasinghe, Kaitlyn Snedden, John O'Connell, Alan Stefans
 <br /><br />
 </span></p>
 
+<p><img align="left" width="120" src="/assets/Figures/Blank.png" hspace="20">
+<span><b>Paula Felina Wefers</b><br />
+  Research Assistant (EU Erasmus+ Traineeship Programme) <br /><br /><br /><br />
+  </span></p>
+
+<p><img align="left" width="120" src="/assets/Figures/Blank.png" hspace="20">
+<span><b>Nino Nettelbeck</b><br />
+  Research Assistant (EU Erasmus+ Traineeship Programme) <br /><br /><br /><br />
+  </span></p>
+
 <!-- ------------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 
 ## Former Team Members
