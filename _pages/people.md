@@ -38,7 +38,7 @@ title: People
   Research Assistant (EU Erasmus+ Traineeship Programme) <br /><br /><br /><br />
   </span></p>
 
-<p><img align="left" width="120" src="/assets/Figures/Blank.png" hspace="20">
+<p><img align="left" width="120" src="/assets/Figures/Nino.jpg" hspace="20">
 <span><b>Nino Nettelbeck</b><br />
   Research Assistant (EU Erasmus+ Traineeship Programme) <br /><br /><br /><br />
   </span></p>
