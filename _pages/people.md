@@ -40,7 +40,7 @@ title: People
 
 <p><img align="left" width="120" src="/assets/Figures/Nino.jpg" hspace="20">
 <span><b>Nino Nettelbeck</b><br />
-  Research Assistant (EU Erasmus+ Traineeship Programme) <br /><br /><br /><br />
+  Research Assistant (EU Erasmus+ Traineeship Programme) <br /><br /><br /><br /><br />
   </span></p>
 
 <p><img align="center" width="860" src="/assets/Figures/NISF2026Group.jpeg"><br />
