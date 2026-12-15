@@ -16,7 +16,7 @@ title: People
 <span><b>Stefanie Wucherer </b><br />
   Ph.D.  <br />
   Thesis title: Developing a hybrid model and supervised learning approach for automated handling tasks using tactile feedback <br />
-  Supervisors: Dr Mark Ng (Main, Ulster), Prof. Florian Kerber (Main, Augsburg University of Applied Sciences), Dr. Robert McMurray (Co, Ulster) <br /><br /> 
+  Supervisors: Dr Mark Ng (Main, Ulster), Prof. Simon Dietrich (Main, Augsburg University of Applied Sciences), Prof. Jürgen Lenz (Co, Augsburg University of Applied Sciences), Prof. Florian Kerber (Co, University of the Bundeswehr Munich), Dr. Robert McMurray (Co, Ulster) <br /><br /> 
   </span></p>
 
 <p><img align="left" width="120" src="/assets/Figures/Blank.png" hspace="20">
